@@ -1,5 +1,3 @@
-<h1 align="center">José Marcelo Andrade</h1>
-
 <p align="center">
   Full Stack Developer · Graduated in Information Systems from Uniplac, Brazil.
 </p>
